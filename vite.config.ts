@@ -51,7 +51,11 @@ export default defineConfig({
       },
     }),
     react(),
-    netlify(),
+    netlify({
+      dev: {
+        edgeFunctions: { enabled: false },
+      },
+    }),
   ],
   resolve: {
     tsconfigPaths: true,

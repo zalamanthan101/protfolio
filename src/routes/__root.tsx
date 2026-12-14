@@ -65,24 +65,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Felix Royson A — Computer Science Student | Cybersecurity" },
+      { name: "google-site-verification", content: "q3EIuD5hbuzGaoTkQIKvzj4ZnUeQy4go05Ufu_09-6U" },
+      { title: "Manthan Makwana — AI Developer | MSc.IT Student" },
       {
         name: "description",
         content:
-          "Portfolio of Felix Royson A — Computer Science & Engineering student specializing in cybersecurity, Android development, networking, and secure systems.",
+          "Portfolio of Manthan Makwana — Final Year MSc.IT student and AI Developer from LJ University, Ahmedabad, specializing in multi-model AI systems, RAG pipelines, intelligent agents, and full-stack AI applications.",
       },
-      { property: "og:title", content: "Felix Royson A — Cybersecurity & Secure Systems" },
+      {
+        name: "keywords",
+        content:
+          "Makwana Manthan, Manthan Makwana portfolio, AI Developer Ahmedabad, Full-Stack Developer, LJ University, Python, FastAPI, Flask, AI Spider Drone",
+      },
+      { property: "og:title", content: "Manthan Makwana — AI Developer & Multi-Agent Systems" },
       {
         property: "og:description",
-        content: "Building secure, reliable software for defence and security-sensitive environments.",
+        content: "Building production-ready AI applications, RAG pipelines, multi-model coding assistants, and intelligent agents.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
-      { rel: "icon", type: "image/png", href: "/favicon.png" },
-      { rel: "shortcut icon", href: "/favicon.ico" },
-      { rel: "apple-touch-icon", href: "/f2r-logo.png" },
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+      { rel: "apple-touch-icon", href: "/mm-logo.svg" },
 
   { rel: "stylesheet", href: appCss },
 

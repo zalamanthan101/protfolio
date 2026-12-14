@@ -71,13 +71,10 @@ import {
   FileText,
   Medal,
 } from "lucide-react";
-import portrait from "@/assets/hero-portrait.png";
-import hackerPortrait from "@/assets/hero-hacker.jpg";
-import hackerPortraitBlue from "@/assets/hero-hacker-blue.jpg";
-import hackerPortraitPurple from "@/assets/hero-hacker-purple.jpg";
+import portrait from "@/assets/manthan.jpeg";
+import coderPortrait from "@/assets/coder-portrait.jpg";
 import socWorkstation from "@/assets/soc-workstation.jpg";
 import stackBackdrop from "@/assets/stack-backdrop.jpg";
-import mitreAttackLogo from "@/assets/mitre-attack-logo.png";
 import esecCampus from "@/assets/esec-campus.jpg";
 import schoolBooks from "@/assets/school-books.jpg";
 import TechText from "@/components/TechText";
@@ -93,26 +90,24 @@ export const Route = createFileRoute("/")({
   component: HomePage,
   head: () => ({
     meta: [
-      { title: "Felix Royson A — Computer Science Student | Security Engineer" },
+      { title: "Manthan Makwana — AI Developer | MSc.IT Student" },
       {
         name: "description",
         content:
-          "Felix Royson A — Integrated M.Tech. Computer Science and Engineering student focused on cybersecurity, security engineering, and intelligent application development.",
+          "Manthan Makwana — Passionate AI Developer and Final Year MSc.IT student focused on multi-model AI systems, RAG pipelines, and intelligent agents using Python, FastAPI, and leading LLM APIs.",
       },
-      { property: "og:title", content: "Felix Royson A — Security Engineer & Cybersecurity" },
+      { property: "og:title", content: "Manthan Makwana — AI Developer & Multi-Agent Systems" },
       {
         property: "og:description",
         content:
-          "Cybersecurity, Android DPC security frameworks, AI landslide early warning GIS, and SOC platforms by Felix Royson A.",
+          "Multi-model AI coding assistants, multi-agent resume analyzers, full-stack AI builders, and AI research by Manthan Makwana.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://felixroys.netlify.app" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
-      { rel: "canonical", href: "https://felixroys.netlify.app" },
       { rel: "preload", as: "image", href: portrait },
-      { rel: "preload", as: "image", href: hackerPortrait },
+      { rel: "preload", as: "image", href: coderPortrait },
     ],
   }),
 });
@@ -120,18 +115,18 @@ export const Route = createFileRoute("/")({
 /* -------------------- REAL DATA -------------------- */
 
 const CONTACT = {
-  name: "Felix Royson A",
-  headline: "Computer Science Student | Security Engineer",
-  email: "felixroys2004@gmail.com",
+  name: "Manthan Makwana",
+  headline: "AI Developer | Final Year MSc.IT Student",
+  email: "makwanamanthan616@gmail.com",
   gmail:
-    "https://mail.google.com/mail/?view=cm&fs=1&to=felixroys2004@gmail.com",
-  phone: "+91 7418915689",
-  whatsapp: "https://wa.me/917418915689",
-  github: "https://github.com/felixroyson/",
-  linkedin: "https://www.linkedin.com/in/felix-royson-a-72894a374/",
-  portfolio: "https://felixroys.netlify.app",
-  location: "Thoothukudi, Tamil Nadu",
-  resume: "/Felix_Royson_Resume.pdf",
+    "https://mail.google.com/mail/?view=cm&fs=1&to=makwanamanthan616@gmail.com",
+  phone: "+91 8238231604",
+  whatsapp: "https://wa.me/918238231604",
+  github: "https://github.com/zalamanthan101",
+  linkedin: "https://www.linkedin.com/in/manthan-makwana-73889a364/",
+  portfolio: "https://github.com/zalamanthan101",
+  location: "Ahmedabad, Gujarat",
+  resume: "/Manthan_Makwana_Resume.pdf",
 };
 
 const NAV_LINKS = [
@@ -139,7 +134,6 @@ const NAV_LINKS = [
   { id: "about", label: "About" },
   { id: "education", label: "Education" },
   { id: "skills", label: "Skills" },
-  { id: "experience", label: "Experience" },
   { id: "work", label: "Projects" },
   { id: "achievements", label: "Achievements" },
   { id: "research", label: "Research" },
@@ -247,13 +241,13 @@ function Header() {
                 boxShadow: "0 0 14px -5px var(--accent)",
               }}
             >
-              FR
+              MM
             </button>
             <a
               href="#home"
               className="hidden font-display text-sm font-medium tracking-[0.22em] sm:block whitespace-nowrap transition-colors hover:text-accent"
             >
-              FELIX ROYSON
+              MANTHAN MAKWANA
             </a>
           </div>
 
@@ -490,19 +484,19 @@ function Hero() {
             className="mb-8 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.3em] text-muted-foreground"
           >
             <span className="h-px w-10" style={{ background: "var(--accent)" }} />
-            <span className="text-accent">I'm Felix Royson</span>
+            <span className="text-accent">I'm Manthan Makwana</span>
           </motion.div>
 
           <h1
-            aria-label="Cybersecurity Engineer. Researcher. Builder."
+            aria-label="AI Systems Developer. Researcher. Builder."
             className="w-full max-w-[680px] select-none"
           >
-            <span className="sr-only">CYBERSECURITY ENGINEER. RESEARCHER. BUILDER.</span>
+            <span className="sr-only">AI SYSTEMS DEVELOPER. RESEARCHER. BUILDER.</span>
             <div className="flex flex-col">
               <div className="h-[54px] sm:h-[68px] md:h-[78px] lg:h-[78px] xl:h-[92px]">
                 <TechText
-                  text="CYBERSECURITY"
-                  referenceText="CYBERSECURITY"
+                  text="AI SYSTEMS"
+                  referenceText="AI SYSTEMS"
                   fontFamily='"Space Grotesk", ui-sans-serif, system-ui, sans-serif'
                   fontWeight={700}
                   fontSize={106}
@@ -527,8 +521,8 @@ function Hero() {
               </div>
               <div className="-mt-1 h-[54px] sm:-mt-1.5 sm:h-[68px] md:h-[78px] lg:-mt-2 lg:h-[78px] xl:-mt-2.5 xl:h-[92px]">
                 <TechText
-                  text="ENGINEER."
-                  referenceText="CYBERSECURITY"
+                  text="DEVELOPER."
+                  referenceText="AI SYSTEMS"
                   fontFamily='"Space Grotesk", ui-sans-serif, system-ui, sans-serif'
                   fontWeight={700}
                   fontSize={106}
@@ -553,7 +547,7 @@ function Hero() {
               </div>
               <div className="my-0.5 flex max-w-full items-center overflow-hidden pl-1 sm:my-1">
                 <SplitFlapText
-                  words={["RESEARCHER.", "UI/UX DESIGNER", "QA ANALYST", "PENTESTER", "SOC ANALYST", "DEVELOPER"]}
+                  words={["RAG ARCHITECT.", "AGENT BUILDER.", "LLM ENGINEER.", "FASTAPI DEV.", "RESEARCHER.", "FULL-STACK AI"]}
                   padTo={15}
                   align="left"
                   fontSize="clamp(22px, 3.65vw, 52px)"
@@ -566,7 +560,7 @@ function Hero() {
                   stagger={0.04}
                   flipsPerChar={6}
                   cycleDelay={2400}
-                  charset="ABCDEFGHIJKLMNOPQRSTUVWXYZ./ "
+                  charset="ABCDEFGHIJKLMNOPQRSTUVWXYZ./ -"
                   depth={0.35}
                   glare={0}
                   order="left"
@@ -576,7 +570,7 @@ function Hero() {
               <div className="-mt-1 h-[54px] sm:-mt-1.5 sm:h-[68px] md:h-[78px] lg:-mt-2 lg:h-[78px] xl:-mt-2.5 xl:h-[92px]">
                 <TechText
                   text="BUILDER."
-                  referenceText="CYBERSECURITY"
+                  referenceText="AI SYSTEMS"
                   fontFamily='"Space Grotesk", ui-sans-serif, system-ui, sans-serif'
                   fontWeight={700}
                   fontSize={106}
@@ -609,9 +603,9 @@ function Hero() {
             className="mt-8 flex flex-col gap-6"
           >
             <p className="max-w-lg text-sm leading-relaxed text-muted-foreground md:text-base">
-              Integrated M.Tech. CSE student focused on cybersecurity, security engineering,
-              and intelligent application development. Designing secure, reliable systems and
-              applying intelligent solutions to real-world security challenges.
+              Passionate AI Developer and Final Year MSc.IT student with hands-on experience building
+              production-ready AI applications. Designing multi-model AI systems, RAG pipelines, and
+              intelligent agents using Python, FastAPI, and leading LLM APIs.
             </p>
             <div className="flex flex-wrap items-center gap-5 pt-1">
               <MagneticButton>
@@ -686,19 +680,6 @@ function SplitLine({ children, delay = 0 }: { children: string; delay?: number }
 }
 
 function PortraitFrame() {
-  const { accent } = useTheme();
-  const activeHackerPortrait =
-    accent === "blue"
-      ? hackerPortraitBlue
-      : accent === "purple"
-        ? hackerPortraitPurple
-        : hackerPortrait;
-  const activeHackerAlt =
-    accent === "blue"
-      ? "Anonymous hooded software engineer avatar with neon-blue FR branding and code deployment HUD"
-      : accent === "purple"
-        ? "Anonymous hooded UI/UX designer avatar with neon-purple FR branding and wireframe design HUD"
-        : "Anonymous autonomous cyber hacker wearing black hoodie with neon-green FR branding and cybersecurity HUD";
   const ref = useRef<HTMLDivElement>(null);
   const rx = useSpring(0, { stiffness: 120, damping: 18 });
   const ry = useSpring(0, { stiffness: 120, damping: 18 });
@@ -715,16 +696,12 @@ function PortraitFrame() {
 
   const isHacker = isHovered || isTapped;
 
-  // Preload all portrait states
+  // Preload both portrait states
   useEffect(() => {
     const preloadDefault = new Image();
     preloadDefault.src = portrait;
-    const preloadHacker = new Image();
-    preloadHacker.src = hackerPortrait;
-    const preloadHackerBlue = new Image();
-    preloadHackerBlue.src = hackerPortraitBlue;
-    const preloadHackerPurple = new Image();
-    preloadHackerPurple.src = hackerPortraitPurple;
+    const preloadCoder = new Image();
+    preloadCoder.src = coderPortrait;
 
     const motionMq = window.matchMedia("(prefers-reduced-motion: reduce)");
     const touchMq = window.matchMedia("(hover: none), (pointer: coarse)");
@@ -776,8 +753,8 @@ function PortraitFrame() {
         aria-pressed={isHacker}
         aria-label={
           isHacker
-            ? "Showing autonomous cyber hacker portrait. Leave or tap to restore normal portrait."
-            : "Felix Royson portrait. Hover or tap to transform into autonomous cyber hacker."
+            ? "Showing AI coder mode portrait. Leave or tap to restore normal portrait."
+            : "Manthan Makwana portrait. Hover or tap to transform into AI coder mode."
         }
         onPointerDown={(e) => {
           lastPointerTypeRef.current = e.pointerType;
@@ -884,7 +861,7 @@ function PortraitFrame() {
           {/* Layer 1: Default Portrait */}
           <img
             src={portrait}
-            alt="Felix Royson — Cybersecurity Engineer portrait"
+            alt="Manthan Makwana — AI Developer portrait"
             width={1024}
             height={1280}
             loading="eager"
@@ -902,7 +879,7 @@ function PortraitFrame() {
             }}
           />
 
-          {/* Layer 2: Autonomous Cyber Hacker (full portrait transition + subtle hover glitch slices) */}
+          {/* Layer 2: AI Coder Mode (switches to coder portrait on hover/tap + cyber scanlines & glitch slices) */}
           <div
             className="pointer-events-none absolute inset-0 transition-opacity duration-[600ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-[opacity]"
             style={{
@@ -910,10 +887,10 @@ function PortraitFrame() {
             }}
           >
             <img
-              src={activeHackerPortrait}
-              alt={activeHackerAlt}
-              width={833}
-              height={1024}
+              src={coderPortrait}
+              alt="Manthan Makwana — AI Coder Mode"
+              width={900}
+              height={1200}
               loading="eager"
               decoding="async"
               draggable={false}
@@ -928,18 +905,18 @@ function PortraitFrame() {
             />
 
             {/* Subtle Scanlines & Digital Noise */}
-            <div className="portrait-scanlines pointer-events-none absolute inset-0 opacity-60" />
+            <div className="portrait-scanlines pointer-events-none absolute inset-0 opacity-55" />
             <div className="portrait-digital-noise pointer-events-none absolute inset-0 opacity-[0.06] mix-blend-overlay" />
 
             {/* Restrained Horizontal Cyber Glitch Slices while hovering */}
             {!reducedMotion && isHacker && (
               <>
                 <img
-                  src={activeHackerPortrait}
+                  src={coderPortrait}
                   alt=""
                   draggable={false}
                   className="portrait-glitch-occasional pointer-events-none absolute inset-0 h-full w-full object-cover mix-blend-screen"
-                  style={{ filter: "saturate(1.45) contrast(1.08)" }}
+                  style={{ filter: "saturate(1.4) contrast(1.08)" }}
                 />
                 <div
                   aria-hidden
@@ -952,6 +929,12 @@ function PortraitFrame() {
                 />
               </>
             )}
+
+            {/* AI Coder Bottom HUD Caption */}
+            <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between font-mono text-[10px] uppercase tracking-[0.25em] text-foreground/85">
+              <span>MM · 2026</span>
+              <span className="text-accent">// AI CODER</span>
+            </div>
           </div>
 
           {/* Initial / Exit Transition Glitch Slices */}
@@ -962,7 +945,7 @@ function PortraitFrame() {
               className="pointer-events-none absolute inset-0 z-20 overflow-hidden"
             >
               <img
-                src={scanPhase === "enter" ? activeHackerPortrait : portrait}
+                src={scanPhase === "enter" ? coderPortrait : portrait}
                 alt=""
                 draggable={false}
                 className="portrait-glitch-a absolute inset-0 h-full w-full object-cover mix-blend-screen"
@@ -1016,13 +999,13 @@ function PortraitFrame() {
               mixBlendMode: "screen",
             }}
           />
-          {/* Base Caption — fades out when hacker HUD's own FR · 2026 // ANALYST takes over */}
+          {/* Base Caption — fades out when cyber HUD takes over */}
           <div
             className="pointer-events-none absolute bottom-4 left-4 right-4 flex items-end justify-between font-mono text-[10px] uppercase tracking-[0.25em] text-foreground/80 transition-opacity duration-[450ms]"
             style={{ opacity: isHacker ? 0 : 1 }}
           >
-            <span>FR · 2026</span>
-            <span className="text-accent">// analyst</span>
+            <span>MM · 2026</span>
+            <span className="text-accent">// ai developer</span>
           </div>
 
           {/* Unobtrusive Touch Indicator for Mobile / Coarse Pointers */}
@@ -1037,7 +1020,7 @@ function PortraitFrame() {
                 color: isHacker ? "var(--accent-bright)" : "rgba(255, 255, 255, 0.75)",
               }}
             >
-              {isHacker ? "Tap · Restore" : "Tap · Hacker Mode"}
+              {isHacker ? "Tap · Restore" : "Tap · Coder Mode"}
             </span>
           )}
         </div>
@@ -1090,12 +1073,11 @@ function MagneticButton({ children }: { children: React.ReactNode }) {
 /* -------------------- SECTION HEADER -------------------- */
 
 const SECTION_META: Record<string, { subtitle: string; Icon: React.ComponentType<{ size?: number }> }> = {
-  "03": { subtitle: "Languages · Frameworks · Security Tools", Icon: Layers },
-  "04": { subtitle: "Security Operations · TriosCyber", Icon: ShieldCheck },
-  "05": { subtitle: "Interfaces · Security Systems · Builds", Icon: Code2 },
-  "06": { subtitle: "Honors · Hackathons · Awards", Icon: Trophy },
-  "08": { subtitle: "Academic & Engineering Milestones", Icon: GitBranch },
-  "09": { subtitle: "Direct Channels · Collaboration", Icon: Mail },
+  "03": { subtitle: "Languages · LLMs · AI Frameworks · Databases", Icon: Layers },
+  "04": { subtitle: "Multi-Model Systems · AI Agents · Full-Stack", Icon: Code2 },
+  "05": { subtitle: "Hackathons · Conferences · Milestones", Icon: Trophy },
+  "07": { subtitle: "Academic & AI Engineering Milestones", Icon: GitBranch },
+  "08": { subtitle: "Direct Channels · Collaboration", Icon: Mail },
 };
 
 function SectionLabel({ number, title }: { number: string; title: string }) {
@@ -1213,10 +1195,10 @@ function About() {
   }, []);
 
   const skillPillars = [
-    { label: "Cybersecurity Engineer", Icon: ShieldCheck },
-    { label: "UI/UX Designer", Icon: Code2 },
-    { label: "Software Engineering", Icon: Layers },
-    { label: "Quality Assurance", Icon: Brain },
+    { label: "AI & LLM Systems", Icon: Brain },
+    { label: "RAG & Vector Pipelines", Icon: Database },
+    { label: "Multi-Agent Workflows", Icon: Bot },
+    { label: "FastAPI & Full-Stack", Icon: Code2 },
   ];
 
   const contactItems = [
@@ -1238,18 +1220,18 @@ function About() {
       label: CONTACT.phone,
       title: "Phone",
       Icon: Phone,
-      href: "tel:+917418915689",
+      href: "tel:+918238231604",
       external: false,
     },
     {
-      label: "github.com/felixroyson",
+      label: "github.com/zalamanthan101",
       title: "GitHub",
       Icon: Github,
       href: CONTACT.github,
       external: true,
     },
     {
-      label: "linkedin.com/in/felix-royson-a-72894a374",
+      label: "linkedin.com/in/manthan-makwana-73889a364",
       title: "LinkedIn",
       Icon: Linkedin,
       href: CONTACT.linkedin,
@@ -1259,29 +1241,29 @@ function About() {
 
   const statsRow = [
     {
-      label: "Integrated M.Tech",
-      value: "CSE (2022–2027)",
+      label: "Integrated MSc. IT",
+      value: "LJ University (2024–2027)",
       Icon: GraduationCap,
     },
     {
-      label: "Projects",
-      value: "5+",
+      label: "AI & Web Projects",
+      value: "8+",
       Icon: Code2,
     },
     {
-      label: "Achievements",
-      value: "3",
+      label: "DA-IICT Hackathon",
+      value: "Top 10",
       Icon: Trophy,
     },
     {
       label: "Research Paper",
-      value: "1",
+      value: "1 (2026)",
       Icon: FileText,
     },
     {
       label: "Domain",
-      value: "Cybersecurity",
-      Icon: ShieldCheck,
+      value: "AI & LLMs",
+      Icon: Brain,
     },
   ];
 
@@ -1335,9 +1317,9 @@ function About() {
             </div>
 
             <h2 className="font-display text-4xl font-bold leading-[1.06] tracking-tight text-[#F5F7F5] sm:text-5xl xl:text-[54px]">
-              I don&apos;t just code.
+              I don&apos;t just prompt.
               <br />I engineer{" "}
-              <span className="text-accent">trust.</span>
+              <span className="text-accent">intelligence.</span>
               <span
                 aria-hidden
                 className="about-cursor-blink ml-1 inline-block font-mono font-normal text-accent"
@@ -1347,11 +1329,10 @@ function About() {
             </h2>
 
             <p className="mt-6 max-w-xl text-sm leading-relaxed text-[#929A96] sm:text-[15.5px]">
-              Integrated M.Tech. in Computer Science and Engineering student focused on
-              cybersecurity, security engineering, and intelligent application development.
-              Hands-on experience in developing security-focused applications and AI-powered
-              solutions, with foundational knowledge of vulnerability assessment, web application
-              security, networking, Python, and security monitoring.
+              Passionate AI Developer and Final Year MSc.IT student at LJ University with hands-on
+              experience building production-ready AI applications. Skilled in designing multi-model
+              AI systems, vectorized RAG pipelines, and intelligent agents using Python, FastAPI,
+              Flask, and leading LLM APIs including Claude, GPT-4, Groq LLaMA, and Google Gemini.
             </p>
 
             {/* Four Angled Skill Cards */}
@@ -1384,7 +1365,7 @@ function About() {
             >
               <img
                 src={socWorkstation}
-                alt="Security engineer wearing headphones facing multiple dark-green cybersecurity monitoring screens"
+                alt="AI developer workstation with multi-screen coding and telemetry monitors"
                 loading="eager"
                 decoding="async"
                 className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.04] motion-reduce:transform-none"
@@ -1509,7 +1490,7 @@ function About() {
                 })}
               </div>
 
-              {/* Bottom Clean Single-Line Focus & Languages Rows */}
+              {/* Bottom Clean Single-Line Focus, Core Stack & Languages Rows */}
               <div className="mt-3 divide-y divide-[#15221a] rounded-xl border border-accent/15 bg-[#060c09]/90 px-3.5">
                 <div className="flex items-center justify-between gap-3 py-2.5">
                   <div className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-[#929A96]">
@@ -1517,7 +1498,17 @@ function About() {
                     <span>Focus</span>
                   </div>
                   <span className="whitespace-nowrap rounded-md border border-accent/35 bg-accent/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-accent">
-                    Security Engineering
+                    AI &amp; Agentic Systems
+                  </span>
+                </div>
+
+                <div className="flex items-center justify-between gap-3 py-2.5">
+                  <div className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-[#929A96]">
+                    <Code2 size={12} className="text-accent" />
+                    <span>Core Stack</span>
+                  </div>
+                  <span className="whitespace-nowrap rounded-md border border-accent/35 bg-accent/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-accent">
+                    Python · FastAPI · LLMs
                   </span>
                 </div>
 
@@ -1527,7 +1518,7 @@ function About() {
                     <span>Languages</span>
                   </div>
                   <span className="whitespace-nowrap rounded-md border border-accent/35 bg-accent/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-accent">
-                    Tamil · English
+                    Gujarati · Hindi · English
                   </span>
                 </div>
               </div>
@@ -1689,7 +1680,7 @@ function Education() {
             {/* Desktop Left Timeline Node */}
             <div className="hidden w-[166px] shrink-0 items-center lg:flex">
               <span className="rounded-full border border-accent/55 bg-[#08130c] px-3 py-1 font-mono text-[11px] font-medium text-[#D5DDD8] shadow-[0_0_16px_-6px_rgba(var(--accent-rgb),0.5)]">
-                2022 – 2027
+                2024 – 2027
               </span>
               <div className="relative flex flex-1 items-center">
                 <span className="timeline-node-pulse h-3.5 w-3.5 shrink-0 rounded-full border-2 border-accent bg-accent" />
@@ -1712,7 +1703,7 @@ function Education() {
               />
 
               <div className="flex flex-col md:flex-row">
-                {/* Text & CGPA Content */}
+                {/* Text & Status Content */}
                 <div className="relative z-10 flex flex-1 flex-col justify-between gap-6 p-6 sm:flex-row sm:items-center sm:p-7">
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
@@ -1721,35 +1712,35 @@ function Education() {
                         <span>University</span>
                       </span>
                       <span className="rounded-full border border-[#223929] bg-[#08120c] px-2.5 py-0.5 font-mono text-[10px] text-[#D5DDD8] lg:hidden">
-                        2022 – 2027
+                        2024 – 2027
                       </span>
                     </div>
 
                     <h3 className="mt-4 font-display text-xl font-bold leading-snug text-[#F5F7F5] sm:text-2xl">
-                      Integrated M.Tech. in Computer Science and Engineering
+                      MSc. IT (Integrated) — Information Technology
                     </h3>
 
                     <div className="mt-1.5 font-sans text-sm font-semibold text-accent">
-                      Erode Sengunthar Engineering College
+                      LJ University
                     </div>
 
                     <div className="mt-2.5 flex items-center gap-1.5 font-sans text-xs text-[#929A96]">
                       <MapPin size={13} className="shrink-0 text-accent/85" />
-                      <span>Perundurai, Tamil Nadu</span>
+                      <span>Ahmedabad, Gujarat</span>
                     </div>
                   </div>
 
-                  {/* CGPA Metric Block */}
+                  {/* Year / Standing Block */}
                   <div className="flex shrink-0 flex-col items-start border-t border-[#18291d] pt-4 sm:items-center sm:border-l sm:border-t-0 sm:pl-6 sm:pr-2 sm:pt-0">
-                    <BarChart2 size={18} className="text-accent" />
+                    <GraduationCap size={18} className="text-accent" />
                     <span className="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#929A96]">
-                      CGPA
+                      Standing
                     </span>
-                    <div className="mt-0.5 font-display text-3xl font-extrabold tracking-tight text-accent sm:text-4xl">
-                      8.09
+                    <div className="mt-0.5 font-display text-2xl font-extrabold tracking-tight text-accent sm:text-3xl">
+                      Final Year
                     </div>
                     <span className="mt-0.5 font-mono text-[10px] text-[#929A96]">
-                      (up to 8th Semester)
+                      (2024 – 2027)
                     </span>
                   </div>
                 </div>
@@ -1758,7 +1749,7 @@ function Education() {
                 <div className="relative h-48 w-full shrink-0 overflow-hidden bg-[#040906] md:h-auto md:w-[31%] md:[clip-path:polygon(11%_0%,100%_0%,100%_100%,0%_100%)]">
                   <img
                     src={esecCampus}
-                    alt="Erode Sengunthar Engineering College campus"
+                    alt="University campus architecture"
                     loading="eager"
                     decoding="async"
                     className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transform-none"
@@ -1780,12 +1771,12 @@ function Education() {
             </div>
           </div>
 
-          {/* ROW 2 — SCHOOLING */}
+          {/* ROW 2 — HIGHER SECONDARY SCHOOLING */}
           <div className="relative flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-0">
             {/* Desktop Left Timeline Node */}
             <div className="hidden w-[166px] shrink-0 items-center lg:flex">
               <span className="rounded-full border border-accent/45 bg-[#08130c] px-3 py-1 font-mono text-[11px] font-medium text-[#D5DDD8] shadow-[0_0_16px_-6px_rgba(var(--accent-rgb),0.45)]">
-                2019 – 2022
+                2023 – 2024
               </span>
               <div className="relative flex flex-1 items-center">
                 <span className="timeline-node-pulse h-3.5 w-3.5 shrink-0 rounded-full border-2 border-accent bg-accent" />
@@ -1805,47 +1796,29 @@ function Education() {
               />
 
               <div className="flex flex-col md:flex-row">
-                {/* Text & HSC/SSLC Content */}
                 <div className="relative z-10 flex flex-1 flex-col justify-between gap-6 p-6 sm:flex-row sm:items-center sm:p-7">
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/10 px-3 py-0.5 font-mono text-[10.5px] font-semibold uppercase tracking-[0.16em] text-accent">
                         <BookOpen size={13} />
-                        <span>Schooling</span>
+                        <span>Higher Secondary</span>
                       </span>
                       <span className="rounded-full border border-[#223929] bg-[#08120c] px-2.5 py-0.5 font-mono text-[10px] text-[#D5DDD8] lg:hidden">
-                        2019 – 2022
+                        2023 – 2024
                       </span>
                     </div>
 
                     <h3 className="mt-4 font-display text-xl font-bold leading-snug text-[#F5F7F5] sm:text-2xl">
-                      Daniel Thomas Matric Higher Secondary School
+                      Higher Secondary (12th Commerce)
                     </h3>
 
                     <div className="mt-1.5 font-sans text-sm font-medium text-accent">
-                      Higher Secondary &amp; Secondary Education
+                      Gujarat Board — Focus on Computer Science
                     </div>
-                  </div>
 
-                  {/* HSC & SSLC Metrics */}
-                  <div className="grid shrink-0 grid-cols-2 gap-6 border-t border-[#18291d] pt-4 sm:border-l sm:border-t-0 sm:pl-6 sm:pr-2 sm:pt-0">
-                    <div>
-                      <GraduationCap size={16} className="text-accent" />
-                      <div className="mt-1.5 font-mono text-[10px] uppercase tracking-wider text-[#929A96]">
-                        HSC (12th)
-                      </div>
-                      <div className="mt-0.5 font-display text-2xl font-bold text-[#F5F7F5]">
-                        76.1%
-                      </div>
-                    </div>
-                    <div className="border-l border-[#18291d] pl-6">
-                      <FileText size={16} className="text-accent" />
-                      <div className="mt-1.5 font-mono text-[10px] uppercase tracking-wider text-[#929A96]">
-                        SSLC (10th)
-                      </div>
-                      <div className="mt-0.5 font-display text-2xl font-bold text-[#F5F7F5]">
-                        63.6%
-                      </div>
+                    <div className="mt-2.5 flex items-center gap-1.5 font-sans text-xs text-[#929A96]">
+                      <MapPin size={13} className="shrink-0 text-accent/85" />
+                      <span>Gujarat, India</span>
                     </div>
                   </div>
                 </div>
@@ -1881,464 +1854,6 @@ function Education() {
   );
 }
 
-/* -------------------- INTERNSHIP EXPERIENCE -------------------- */
-
-function WazuhBrandLogo() {
-  return (
-    <img
-      src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/wazuh.svg"
-      alt="Wazuh logo"
-      width={30}
-      height={30}
-      loading="eager"
-      decoding="async"
-      draggable={false}
-      className="h-7 w-7 object-contain select-none"
-    />
-  );
-}
-
-function SplunkBrandLogo() {
-  return (
-    <img
-      src="https://api.iconify.design/simple-icons/splunk.svg?color=%2365a637"
-      alt="Splunk logo"
-      width={68}
-      height={68}
-      loading="eager"
-      decoding="async"
-      draggable={false}
-      className="h-14 w-16 object-contain select-none"
-    />
-  );
-}
-
-function MitreAttackBrandLogo() {
-  return (
-    <img
-      src={mitreAttackLogo}
-      alt="MITRE ATT&CK logo"
-      width={76}
-      height={24}
-      loading="eager"
-      decoding="async"
-      draggable={false}
-      className="h-4 w-auto max-w-[76px] object-contain select-none"
-    />
-  );
-}
-
-function InternshipExperience() {
-  const { palette } = useTheme();
-  const containerRef = useRef<HTMLDivElement>(null);
-  const isInView = useInView(containerRef, { once: true });
-  const [visible, setVisible] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
-
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const sync = () => setReducedMotion(mq.matches);
-    sync();
-    mq.addEventListener("change", sync);
-    return () => mq.removeEventListener("change", sync);
-  }, []);
-
-  useEffect(() => {
-    if (isInView) {
-      setVisible(true);
-      return;
-    }
-    const check = () => {
-      const el = containerRef.current;
-      if (!el) return;
-      const r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight * 0.95 && r.bottom > 0) {
-        setVisible(true);
-      }
-    };
-    check();
-    window.addEventListener("scroll", check, { passive: true });
-    return () => window.removeEventListener("scroll", check);
-  }, [isInView]);
-
-  const socTools = [
-    {
-      name: "Wazuh",
-      role: "SIEM & XDR Monitoring",
-      href: "https://wazuh.com/",
-      logo: <WazuhBrandLogo />,
-    },
-    {
-      name: "Splunk",
-      role: "Log Correlation & Search",
-      href: "https://www.splunk.com/",
-      logo: <SplunkBrandLogo />,
-    },
-    {
-      name: "MITRE ATT&CK",
-      role: "Adversary TTP Mapping",
-      href: "https://attack.mitre.org/",
-      logo: <MitreAttackBrandLogo />,
-    },
-  ];
-
-  const coreDomains = [
-    { label: "Security Monitoring", Icon: Eye },
-    { label: "Log Analysis", Icon: Terminal },
-    { label: "Alert Triage", Icon: Activity },
-    { label: "Incident Investigation", Icon: ShieldCheck },
-  ];
-
-  const activityLog = [
-    {
-      step: "01",
-      title: "Program Onboarding",
-      detail: "Task-based SOC internship",
-      completed: true,
-      final: false,
-    },
-    {
-      step: "02",
-      title: "Security Monitoring",
-      detail: "Wazuh and SIEM telemetry",
-      completed: true,
-      final: false,
-    },
-    {
-      step: "03",
-      title: "Log Investigation",
-      detail: "Log analysis and alert triage",
-      completed: true,
-      final: false,
-    },
-    {
-      step: "04",
-      title: "Program Completion",
-      detail: "October 2026",
-      completed: true,
-      final: true,
-    },
-  ];
-
-  return (
-    <Scroll3DSection id="experience">
-      <SectionLabel number="04" title="Internship Experience" />
-
-      <motion.div
-        ref={containerRef}
-        initial={false}
-        animate={{ opacity: visible ? 1 : 0.92, y: visible || reducedMotion ? 0 : 12 }}
-        transition={{ duration: reducedMotion ? 0 : 0.5, ease: [0.22, 1, 0.36, 1] }}
-      >
-        <StarBorder
-          as="div"
-          card
-          color={palette.hex}
-          trailColor={palette.secondary}
-          duration={6}
-          thickness={1.2}
-          radius={16}
-          trailLength={0.28}
-          stars={2}
-          glow={0.6}
-          hover="lap"
-          clickPulse={false}
-          backgroundColor="rgba(7, 13, 10, 0.95)"
-          borderColor={`rgba(${palette.rgb}, 0.25)`}
-          className="rounded-2xl shadow-[0_24px_60px_-24px_rgba(0,0,0,0.9)] backdrop-blur-md"
-        >
-        <div className="relative overflow-hidden rounded-2xl">
-        {/* Top subtle neon highlight */}
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-x-12 top-0 h-[1px] bg-gradient-to-r from-transparent via-accent/75 to-transparent"
-        />
-        <div aria-hidden className="pointer-events-none absolute inset-0 grid-bg opacity-25" />
-
-        {/* Top Command Centre Header Bar */}
-        <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 border-b border-accent/15 bg-[#08100b]/90 px-5 py-2.5 backdrop-blur-md">
-          <div className="flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.2em] text-accent">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_8px_var(--accent-hex)] animate-pulse motion-reduce:animate-none" />
-            <span>TRIOSCYBER // SECURITY OPERATIONS CENTER</span>
-          </div>
-          <div className="flex flex-wrap items-center gap-3 font-mono text-[10.5px] uppercase tracking-wider text-muted-foreground">
-            <span className="inline-flex items-center gap-1.5 text-foreground/85">
-              <Monitor size={12} className="text-accent/80" />
-              <span>Virtual</span>
-            </span>
-            <span className="text-[#23382a]">|</span>
-            <span className="inline-flex items-center gap-1.5 text-foreground/95">
-              <Calendar size={12} className="text-accent/80" />
-              <span>September 2026 – October 2026</span>
-            </span>
-          </div>
-        </div>
-
-        {/* Pictorial 3-Panel Command Layout */}
-        <div className="relative z-10 p-4 sm:p-5">
-          <div className="grid grid-cols-1 gap-4 lg:grid-cols-[0.76fr_1.34fr_0.9fr]">
-            {/* PANEL 1 — Dedicated Pictorial SOC Workstation Visual */}
-            <div
-              data-reveal="left"
-              className="cyber-sheen group relative min-h-[220px] overflow-hidden rounded-xl border border-accent/20 bg-[#040906]"
-            >
-              <img
-                src={socWorkstation}
-                alt="SOC Security Operations monitoring workstation"
-                loading="eager"
-                decoding="async"
-                className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transform-none"
-              />
-              <div
-                aria-hidden
-                className="pointer-events-none absolute inset-0"
-                style={{
-                  background:
-                    "linear-gradient(180deg, rgba(4,9,6,0.45) 0%, transparent 38%, rgba(4,9,6,0.92) 100%)",
-                }}
-              />
-              {/* Top-left live indicator */}
-              <div className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full border border-accent/45 bg-[#040a06]/85 px-2.5 py-0.5 font-mono text-[9.5px] uppercase tracking-wider text-accent backdrop-blur-sm">
-                <span className="h-1.5 w-1.5 rounded-full bg-accent animate-pulse motion-reduce:animate-none" />
-                <span>SOC WORKSTATION</span>
-              </div>
-              {/* Bottom visual caption */}
-              <div className="absolute inset-x-3 bottom-3 flex items-center justify-between gap-2 rounded-lg border border-accent/25 bg-[#050c08]/88 px-3 py-2 backdrop-blur-md">
-                <div>
-                  <div className="font-mono text-[9px] uppercase tracking-[0.16em] text-[#929A96]">
-                    Organization
-                  </div>
-                  <div className="font-display text-xs font-semibold text-[#F5F7F5]">
-                    TriosCyber · Virtual
-                  </div>
-                </div>
-                <span className="inline-flex items-center gap-1 rounded-md border border-accent/40 bg-accent/12 px-2 py-0.5 font-mono text-[9.5px] font-semibold uppercase text-accent">
-                  <Check size={10} />
-                  <span>Completed</span>
-                </span>
-              </div>
-            </div>
-
-            {/* PANEL 2 — Role Header + Pictorial 4-Stage Workflow Map */}
-            <div
-              data-reveal
-              className="flex flex-col justify-between gap-4 rounded-xl border border-accent/20 bg-[#060c08]/95 p-5"
-            >
-              <div>
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/35 bg-accent/10 px-2.5 py-0.5 font-mono text-[9.5px] uppercase tracking-[0.18em] text-accent">
-                    <Layers size={11} />
-                    <span>Task-Based SOC Program</span>
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-[9.5px] uppercase tracking-wider text-emerald-300">
-                    <CheckCircle2 size={10} />
-                    <span>Sep – Oct 2026</span>
-                  </span>
-                </div>
-
-                <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <h3 className="font-display text-2xl font-bold tracking-tight text-[#F5F7F5] sm:text-3xl">
-                    SOC <span className="text-accent">Intern</span>
-                  </h3>
-                  <span className="font-mono text-xs text-accent/90">
-                    TriosCyber · Virtual Internship
-                  </span>
-                </div>
-
-                <p className="mt-2 text-xs leading-relaxed text-slate-300">
-                  Completed task-based SOC fundamentals in security monitoring, SIEM/XDR log correlation, alert triage, and MITRE ATT&amp;CK mapping.
-                </p>
-              </div>
-
-              {/* Pictorial 2x2 Visual Node Grid for Core Domains */}
-              <div>
-                <div className="mb-2.5 flex items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-accent/90">
-                  <span className="inline-flex items-center gap-1.5">
-                    <Activity size={11} />
-                    <span>SOC Operations Pipeline</span>
-                  </span>
-                  <span className="text-[#929A96]">04 Core Domains</span>
-                </div>
-
-                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-                  {[
-                    {
-                      step: "01",
-                      label: coreDomains[0].label,
-                      sub: "Wazuh SIEM & XDR",
-                      Icon: coreDomains[0].Icon,
-                    },
-                    {
-                      step: "02",
-                      label: coreDomains[1].label,
-                      sub: "Splunk log queries",
-                      Icon: coreDomains[1].Icon,
-                    },
-                    {
-                      step: "03",
-                      label: coreDomains[2].label,
-                      sub: "Event prioritization",
-                      Icon: coreDomains[2].Icon,
-                    },
-                    {
-                      step: "04",
-                      label: coreDomains[3].label,
-                      sub: "MITRE ATT&CK TTPs",
-                      Icon: coreDomains[3].Icon,
-                    },
-                  ].map((node) => (
-                    <div
-                      key={node.step}
-                      className="cyber-sheen group flex items-center gap-2.5 rounded-xl border border-[#1a2c20] bg-[#0a130e]/90 p-2.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/55 hover:bg-[#0e1c14]"
-                    >
-                      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-accent/30 bg-[#0f2116] text-accent transition-transform duration-200 group-hover:scale-105">
-                        <node.Icon size={15} />
-                      </span>
-                      <div className="min-w-0">
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-mono text-[9px] text-accent">{node.step}</span>
-                          <span className="font-display text-[11.5px] font-semibold leading-tight text-[#F5F7F5] xl:text-xs">
-                            {node.label}
-                          </span>
-                        </div>
-                        <div className="font-mono text-[9.5px] text-slate-400">
-                          {node.sub}
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            {/* PANEL 3 — Tools & Frameworks Stack */}
-            <div
-              data-reveal="right"
-              className="flex flex-col justify-between rounded-xl border border-accent/20 bg-[#060c08]/95 p-4"
-            >
-              <div>
-                <div className="mb-3 flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.2em] text-accent">
-                    <Shield size={13} />
-                    <span>Tools &amp; Frameworks</span>
-                  </div>
-                  <span className="font-mono text-[9.5px] uppercase tracking-wider text-[#929A96]">
-                    03 Stack
-                  </span>
-                </div>
-
-                <div className="space-y-2.5">
-                  {socTools.map((tool) => (
-                    <a
-                      key={tool.name}
-                      href={tool.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="cyber-btn group flex items-center justify-between gap-3 rounded-xl border border-[#19281e] bg-[#0a120d]/90 px-3 py-2.5 hover:border-accent/55 hover:bg-[#0e1a13] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-hex)]"
-                    >
-                      <div className="flex min-w-0 items-center gap-3">
-                        <div className="flex h-9 w-[78px] shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#1d2e23] bg-[#040806] px-1.5">
-                          {tool.logo}
-                        </div>
-                        <div className="min-w-0">
-                          <div className="font-display text-[13px] font-semibold text-[#F5F7F5] transition-colors group-hover:text-accent">
-                            {tool.name}
-                          </div>
-                          <div className="truncate font-mono text-[10px] text-slate-400">
-                            {tool.role}
-                          </div>
-                        </div>
-                      </div>
-                      <ArrowUpRight
-                        size={14}
-                        className="shrink-0 text-slate-500 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent"
-                      />
-                    </a>
-                  ))}
-                </div>
-              </div>
-
-              <div className="mt-3 rounded-lg border border-[#17281d] bg-[#09120c] px-3 py-2 font-mono text-[10px] text-slate-400">
-                Verified SIEM · XDR · Adversary TTPs
-              </div>
-            </div>
-          </div>
-
-          {/* BOTTOM HORIZONTAL PICTORIAL STEPPER — SOC Activity Log */}
-          <div className="mt-4 rounded-xl border border-accent/20 bg-[#060c08]/95 px-4 py-3.5 sm:px-5">
-            <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-              <div className="flex items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.2em] text-slate-200">
-                <Terminal size={13} className="text-accent" />
-                <span>SOC Activity Log</span>
-              </div>
-              <span className="inline-flex items-center gap-1 rounded-md border border-accent/40 bg-accent/10 px-2.5 py-0.5 font-mono text-[9.5px] font-semibold uppercase tracking-wider text-accent">
-                <Check size={10} />
-                <span>Program Completed</span>
-              </span>
-            </div>
-
-            <div className="relative">
-              {/* Horizontal connector beam + live telemetry packet on desktop */}
-              <div
-                aria-hidden
-                className="pointer-events-none absolute left-6 right-6 top-3.5 hidden h-[2px] bg-accent/20 lg:block"
-              />
-              <motion.div
-                aria-hidden
-                initial={false}
-                animate={{ scaleX: visible || reducedMotion ? 1 : 0.1 }}
-                transition={{ duration: reducedMotion ? 0 : 0.9, ease: [0.22, 1, 0.36, 1] }}
-                style={{ transformOrigin: "left" }}
-                className="pointer-events-none absolute left-6 right-6 top-3.5 hidden h-[2px] overflow-hidden bg-gradient-to-r from-accent/75 via-accent to-accent shadow-[0_0_8px_rgba(var(--accent-bright-rgb),0.5)] lg:block"
-              >
-                {!reducedMotion && <span className="soc-log-packet" />}
-              </motion.div>
-
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                {activityLog.map((entry, idx) => (
-                  <motion.div
-                    key={entry.step}
-                    initial={reducedMotion ? false : { opacity: 0.4, y: 12 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.2 }}
-                    transition={{
-                      duration: reducedMotion ? 0 : 0.42,
-                      delay: reducedMotion ? 0 : idx * 0.1,
-                      ease: [0.22, 1, 0.36, 1],
-                    }}
-                    className="group/step relative flex items-start gap-2.5 rounded-lg border border-accent/15 bg-[#09110c]/90 p-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/45 lg:flex-col lg:gap-2 lg:border-transparent lg:bg-transparent lg:p-0 lg:hover:border-transparent"
-                  >
-                    {entry.final ? (
-                      <span className="timeline-node-pulse relative z-10 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-accent bg-accent text-[#040805] shadow-[0_0_12px_rgba(var(--accent-bright-rgb),0.75)] transition-transform duration-300 group-hover/step:scale-110">
-                        <Check size={13} strokeWidth={3} />
-                      </span>
-                    ) : (
-                      <span className="relative z-10 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 border-accent bg-[#060c08] font-mono text-[10px] font-bold text-accent transition-all duration-300 group-hover/step:scale-110 group-hover/step:bg-accent/20 group-hover/step:shadow-[0_0_14px_rgba(var(--accent-rgb),0.55)]">
-                        {entry.step}
-                      </span>
-                    )}
-
-                    <div className="min-w-0">
-                      <div className="font-display text-xs font-semibold text-[#F5F7F5] transition-colors duration-200 group-hover/step:text-accent">
-                        {entry.title}
-                      </div>
-                      <div className="font-mono text-[10px] text-slate-400">
-                        {entry.detail}
-                      </div>
-                    </div>
-                  </motion.div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-        </div>
-        </StarBorder>
-      </motion.div>
-    </Scroll3DSection>
-  );
-}
-
 /* -------------------- WORK & PROJECT IMAGES SHOWCASE -------------------- */
 
 type ProjectItem = {
@@ -2353,75 +1868,147 @@ type ProjectItem = {
   highlights: string[];
   systemFile: string;
   href?: string;
+  demoHref?: string;
   repoNote?: string;
 };
 
 const PROJECTS: ProjectItem[] = [
   {
-    name: "S.H.I.E.L.D",
-    tag: "Secure Handover Integrity, Evidence, Logging and Delegation",
-    category: ["Cybersecurity", "Android & Safety"],
-    period: "Jun 2026 — Present",
-    desc: "Developing an unrooted Android DPC-based security framework for protecting sensitive applications and data during temporary device handovers. Implemented application isolation, USB restrictions, TEE-backed cryptographic key management, remote emergency lockdown, and security audit logging.",
-    stack: ["Android Studio", "Kotlin Jetpack Compose", "Android DPC", "TEE Cryptography", "Audit Logging"],
+    name: "StackMind (Manthan AI)",
+    tag: "Multi-Model AI Coding Assistant",
+    category: ["AI Agents", "Developer Tools"],
+    period: "2025 — 2026",
+    desc: "Built a production-ready coding assistant integrating 4 LLMs: Claude, GPT-4, Groq LLaMA, and Gemini. Designed an intelligent model router that automatically selects optimal endpoints based on task complexity, integrated a vectorized RAG pipeline to parse entire workspace codebases as context layers, and deployed as a custom VS Code extension.",
+    stack: ["FastAPI", "Claude", "GPT-4", "Groq LLaMA", "Gemini", "RAG", "VS Code Extension"],
+    image: "/projects/stackmind.jpg",
+    statusBadge: "VS CODE EXTENSION",
+    highlights: [
+      "4-LLM Intelligent Model Router",
+      "Vectorized Workspace RAG Pipeline",
+      "Custom VS Code Extension Deployment",
+    ],
+    systemFile: "stackmind-router.py",
+    href: "https://github.com/zalamanthan101/manthan_ai",
+    demoHref: "https://manthan-ai-phi.vercel.app",
+  },
+  {
+    name: "Sentinel AI",
+    tag: "Multi-Agent Resume Analyzer",
+    category: ["AI Agents", "Full-Stack AI"],
+    period: "DA-IICT Hackathon",
+    desc: "Achieved a Top 10 Finalist position at the national DA-IICT Hackathon (organized on Unstop). Engineered a 4-agent concurrent pipeline (Parser, Matcher, Normalizer, and Inquisitor) working in sync to conduct contextual matrix comparisons of resumes vs job descriptions, rendering match metrics and missing skills.",
+    stack: ["Flask", "Multi-Agent", "Groq", "Python", "Concurrent Pipeline"],
+    image: "/projects/sentinel.jpg",
+    statusBadge: "TOP 10 FINALIST · DA-IICT",
+    highlights: [
+      "4-Agent Concurrent Pipeline",
+      "Contextual Resume-JD Matrix",
+      "Match Metrics & Missing Skills Engine",
+    ],
+    systemFile: "sentinel-agents.py",
+    href: CONTACT.github,
+  },
+  {
+    name: "AI Resume Generator",
+    tag: "Full-Stack Resume Builder Platform",
+    category: ["Full-Stack AI", "AI Agents"],
+    period: "Full-Stack Platform",
+    desc: "Built a full-stack resume platform with 9 live-preview templates, inline editing, and one-click PDF export via WeasyPrint. Integrated multi-provider AI (Groq, OpenAI, Gemini) for ATS-optimized summaries and bullets, smart PDF/DOCX/TXT resume import with regex fallback, email-OTP & Google OAuth login, and an admin panel with analytics.",
+    stack: ["Flask", "WeasyPrint", "Groq", "OpenAI", "Gemini", "Google OAuth", "Email OTP"],
+    image: "/projects/resume-builder.jpg",
+    statusBadge: "9 TEMPLATES · FULL-STACK",
+    highlights: [
+      "9 Live-Preview Templates & PDF Export",
+      "Multi-Provider AI ATS Optimization",
+      "Smart Resume Import, OAuth & Admin Panel",
+    ],
+    systemFile: "resume-builder-app.py",
+    href: "https://github.com/zalamanthan101/Ai-resume-generator",
+  },
+  {
+    name: "AI Spider Drone (CDPR)",
+    tag: "Real-Time Weed Eradication System",
+    category: "Computer Vision",
+    period: "Presented 2026",
+    desc: "Designed an AI-powered Cable-Driven Parallel Robot (CDPR) Spider Drone for precision agriculture in wheat fields. Deployed Multiscale CNN + YOLOv7 tracking achieving 98.92% real-time weed recognition accuracy, paired with a fuzzy PID controller for high-voltage non-chemical weed eradication with zero residues.",
+    stack: ["Multiscale CNN", "YOLOv7", "Computer Vision", "Fuzzy PID", "CDPR Robotics", "Python"],
+    image: "/projects/spider-drone.jpg",
+    statusBadge: "ICMOTARSS-2026 PAPER",
+    highlights: [
+      "98.92% Real-Time Weed Recognition",
+      "Multiscale CNN + YOLOv7 Tracking",
+      "Fuzzy PID Zero-Residue Eradication",
+    ],
+    systemFile: "spider-drone-vision.py",
+    href: "#research",
+  },
+  {
+    name: "AI Quiz Generator",
+    tag: "Automated Assessment & Quiz Engine",
+    category: ["AI Agents", "Full-Stack AI"],
+    period: "2025",
+    desc: "Automatically generates structured questions and interactive quizzes from any given text, notes, or topic using AI language models with a clean Flask-powered backend.",
+    stack: ["Python", "Flask", "LLMs", "NLP"],
     image: "/projects/shield.jpg",
-    statusBadge: "ICCCIoT 2026 #309",
-    highlights: ["Unrooted Android DPC Isolation", "TEE-Backed Cryptographic Keys", "Remote Emergency Lockdown"],
-    systemFile: "shield-dpc-framework.kt",
-    href: CONTACT.github,
-    repoNote: "(Under Development)",
+    statusBadge: "AI TOOL",
+    highlights: [
+      "Topic & Text-to-Quiz Generation",
+      "Flask Backend Orchestration",
+      "Structured Question Formatting",
+    ],
+    systemFile: "ai-quiz-generator.py",
+    href: "https://github.com/zalamanthan101/qize",
   },
   {
-    name: "LandGuard AI",
-    tag: "AI Powered Landslide Risk Monitoring & Early-Warning",
-    category: "AI & Automation",
-    period: "Sep 2026 — Present",
-    desc: "Developing an AI-powered landslide risk monitoring platform using satellite imagery, rainfall, terrain and soil data to identify vulnerable zones and generate early warnings. Built an interactive React-Leaflet GIS dashboard with automated risk alerts and GPS-enabled field reporting.",
-    stack: ["Python", "LightGBM", "XGBoost", "React", "TypeScript", "Leaflet", "GIS"],
-    image: "/projects/landguard.jpg",
-    statusBadge: "ACTIVE DEV",
-    highlights: ["Satellite & Soil Risk Analytics", "Interactive React-Leaflet GIS Map", "Automated Risk Alerting Engine"],
-    systemFile: "landguard-risk-engine.py",
-    href: CONTACT.github,
-    repoNote: "(Under Development)",
-  },
-  {
-    name: "F.A.S.A",
-    tag: "File Automation and Security Assistance",
-    category: "Cybersecurity",
-    period: "Feb 2026 — Apr 2026",
-    desc: "Developed a secure file analysis and automation platform to monitor and organize system files. Implemented automated file scanning and structured categorization to improve file management and visibility. Designed an interactive web interface for analyzing file metadata and system storage patterns. Built using a modular and scalable architecture to demonstrate security-focused system design principles.",
-    stack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "JWT", "Multer"],
-    image: "/projects/fasa.jpg",
-    statusBadge: "COMPLETED",
-    highlights: ["Automated File Scanning & Classification", "System Storage & Metadata Analysis", "Security-Focused Modular Architecture"],
-    systemFile: "fasa-security-scanner.js",
-    href: "https://github.com/felixroyson/trusty-file-protector",
-  },
-  {
-    name: "SOC-X",
-    tag: "Security Operation Center Extreme",
-    category: "Cybersecurity",
-    period: "Jul 2025 — Aug 2025",
-    desc: "Developed a centralized SOC simulation platform for monitoring and analyzing security events, featuring multi-domain alert monitoring, brute-force detection, malware and vulnerability tracking, severity classification, incident escalation, IP blocking, and real-time event simulation.",
-    stack: ["React.js", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "Python"],
-    image: "/projects/socx.jpg",
-    statusBadge: "PRODUCTION SOC",
-    highlights: ["Multi-Domain Alert Monitoring", "Brute-Force & Vulnerability Tracking", "Automated IP Blocking & Escalation"],
-    systemFile: "socx-command-center.api",
-    href: "https://github.com/felixroyson/soc-command-center",
-  },
-  {
-    name: "Modus Mapping",
-    tag: "Intelligent Crime Pattern Analysis Platform",
-    category: "Cybersecurity",
-    period: "Sep 2025",
-    desc: "Developed a crime-analysis platform for law enforcement to manage criminal records, visualize geographical crime patterns, and identify relationships between incidents to support investigation workflows.",
-    stack: ["React", "TypeScript", "Supabase", "Tailwind CSS", "Lucide React", "XLSX"],
+    name: "Smart Bus Management System",
+    tag: "AI/ML Public Transit Route Optimizer",
+    category: ["Systems & Web", "AI Agents"],
+    period: "2025",
+    desc: "AI/ML-powered solution designed to optimize public transportation routing, scheduling, and real-time bus fleet management backed by Python and MySQL.",
+    stack: ["Python", "AI/ML", "MySQL", "Route Optimization"],
     image: "/projects/pup.jpg",
-    statusBadge: "HACKZILLA 2K25 WINNER",
-    highlights: ["Crime Pattern Geo-Visualization", "Criminal Record Management System", "Investigation Workflow Relationship Graphs"],
-    systemFile: "modus-mapping-core.tsx",
+    statusBadge: "AI + SYSTEMS",
+    highlights: [
+      "ML-Driven Route Optimization",
+      "Real-Time Fleet Scheduling",
+      "MySQL Transit Persistence",
+    ],
+    systemFile: "smart-bus-optimizer.py",
+    href: "https://github.com/zalamanthan101/Smart-Bus-Management-System2",
+  },
+  {
+    name: "Real-Life Location Tracker",
+    tag: "Live Map Geolocation Web Platform",
+    category: "Systems & Web",
+    period: "2025",
+    desc: "Web-based system for real-time location tracking with live interactive map integration, built using JavaScript, Maps API, and PHP.",
+    stack: ["JavaScript", "Maps API", "PHP", "HTML/CSS"],
+    image: "/projects/landguard.jpg",
+    statusBadge: "LIVE MAPS",
+    highlights: [
+      "Real-Time Coordinate Streaming",
+      "Interactive Maps API Integration",
+      "Responsive Web Tracking UI",
+    ],
+    systemFile: "location-tracker.js",
+    href: CONTACT.github,
+  },
+  {
+    name: "School Management System",
+    tag: "Institutional Database Management Suite",
+    category: "Systems & Web",
+    period: "2024 — 2025",
+    desc: "Comprehensive database-driven application for institutional administration, student records, and academic workflows built using C++ and PL/SQL.",
+    stack: ["C++", "PL/SQL", "Relational DB"],
+    image: "/projects/fasa.jpg",
+    statusBadge: "SYSTEMS BUILD",
+    highlights: [
+      "C++ Core Administration Engine",
+      "PL/SQL Stored Procedures & Triggers",
+      "Structured Student & Fee Records",
+    ],
+    systemFile: "school-mgmt-core.cpp",
+    href: CONTACT.github,
   },
 ];
 
@@ -2837,7 +2424,7 @@ function Work() {
     return () => mq.removeEventListener("change", sync);
   }, []);
 
-  const categories = ["All", "Cybersecurity", "Android & Safety", "AI & Automation"];
+  const categories = ["All", "AI Agents", "Full-Stack AI", "Computer Vision", "Systems & Web"];
 
   const displayedProjects =
     activeFilter === "All"
@@ -2865,7 +2452,7 @@ function Work() {
   return (
     <Scroll3DSection id="work">
       {/* Header with Title and Category Filter Chips */}
-        <SectionLabel number="05" title="Projects" />
+        <SectionLabel number="04" title="Projects" />
         <div className="mb-6 flex flex-wrap justify-end gap-1.5">
           {categories.map((cat) => (
             <button
@@ -2996,20 +2583,39 @@ function Work() {
                   </div>
                 </div>
 
-                {currentProject.href && (
-                  <div className="mt-5 flex items-center gap-3">
-                    <a
-                      href={currentProject.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex items-center gap-2 rounded-lg px-4 py-2.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-background transition-opacity hover:opacity-90"
-                      style={{ background: "var(--accent)" }}
-                    >
-                      <Github size={14} />
-                      <span>
-                        View Repository{currentProject.repoNote ? ` ${currentProject.repoNote}` : ""}
-                      </span>
-                    </a>
+                {(currentProject.href || currentProject.demoHref) && (
+                  <div className="mt-5 flex flex-wrap items-center gap-3">
+                    {currentProject.demoHref && (
+                      <a
+                        href={currentProject.demoHref}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex items-center gap-2 rounded-lg px-4 py-2.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-background transition-opacity hover:opacity-90"
+                        style={{ background: "var(--accent)" }}
+                      >
+                        <Globe size={14} />
+                        <span>Live Demo</span>
+                      </a>
+                    )}
+                    {currentProject.href && (
+                      <a
+                        href={currentProject.href}
+                        target={currentProject.href.startsWith("#") ? undefined : "_blank"}
+                        rel={currentProject.href.startsWith("#") ? undefined : "noreferrer"}
+                        className={`flex items-center gap-2 rounded-lg px-4 py-2.5 font-mono text-[11px] font-semibold uppercase tracking-wider transition-all ${
+                          currentProject.demoHref
+                            ? "border border-accent/50 bg-accent/10 text-accent hover:bg-accent/20"
+                            : "text-background hover:opacity-90"
+                        }`}
+                        style={currentProject.demoHref ? undefined : { background: "var(--accent)" }}
+                      >
+                        <Github size={14} />
+                        <span>
+                          {currentProject.href === "#research" ? "View Research" : "View Repository"}
+                          {currentProject.repoNote ? ` ${currentProject.repoNote}` : ""}
+                        </span>
+                      </a>
+                    )}
                   </div>
                 )}
               </motion.div>
@@ -3037,36 +2643,36 @@ type AchievementItem = {
 
 const ACHIEVEMENTS: AchievementItem[] = [
   {
-    id: "03",
-    award: "State Rounds Finalist",
-    event: "BitNBuild'25 Hackathon",
-    institution: "GDSC CRCE",
-    badge: "MODUS MAPPING",
-    badgeType: "project",
-    year: "2025",
-    desc: "Selected as State Rounds Finalist for building and pitching Modus Mapping in a multi-stage competitive hackathon.",
-    Icon: Award,
-  },
-  {
     id: "01",
-    award: "Best Innovative Idea Award",
-    event: "HACKZILLA 2K25 Hackathon",
-    institution: "KPRIET",
-    badge: "MODUS MAPPING",
+    award: "Top 10 Finalist",
+    event: "National DA-IICT Hackathon",
+    institution: "Organized on Unstop",
+    badge: "SENTINEL AI",
     badgeType: "project",
     year: "2025",
-    desc: "Awarded for designing an intelligent crime pattern analysis and geospatial relationship mapping platform for law enforcement workflows.",
+    desc: "Selected among the Top 10 Finalists nationally at the DA-IICT Hackathon for engineering Sentinel AI, a 4-agent concurrent resume analysis pipeline.",
     Icon: Trophy,
   },
   {
     id: "02",
-    award: "2nd Prize",
-    event: "VYASA 2K26 Inter-College Event",
-    institution: "ESEC",
-    badge: "TECHNICAL PRESENTATION",
+    award: "Accepted & Presented Paper",
+    event: "ICMOTARSS-2026",
+    institution: "IFERP 3rd International Conference",
+    badge: "RESEARCH PAPER",
     badgeType: "category",
     year: "2026",
-    desc: "Secured 2nd place at VYASA 2K26 hosted by Erode Sengunthar Engineering College.",
+    desc: "Presented research on an AI-Enabled Spider Drone System deploying Multiscale CNN + YOLOv7 tracking with 98.92% real-time weed recognition accuracy.",
+    Icon: Award,
+  },
+  {
+    id: "03",
+    award: "Production VS Code Extension",
+    event: "StackMind (Manthan AI)",
+    institution: "4-LLM Coding Assistant",
+    badge: "STACKMIND",
+    badgeType: "project",
+    year: "2026",
+    desc: "Built and deployed a multi-model coding assistant integrating Claude, GPT-4, Groq LLaMA, and Gemini with intelligent routing and vectorized workspace RAG.",
     Icon: Medal,
   },
 ];
@@ -3242,14 +2848,14 @@ function Achievements() {
                 <Trophy size={18} />
               </span>
               <span className="font-mono text-2xl font-bold tracking-tight text-accent sm:text-3xl">
-                06
+                05
               </span>
               <div>
                 <h2 className="font-display text-lg font-bold uppercase tracking-[0.12em] text-[#F5F7F5] sm:text-xl">
                   Achievements
                 </h2>
                 <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#929A96]">
-                  Recognitions · Competitions · Wins
+                  Recognitions · Hackathons · Conferences
                 </div>
               </div>
             </div>
@@ -3358,15 +2964,15 @@ function Achievements() {
 }
 
 const RESEARCH_PAPER = {
-  conference: "ICCCIoT 2026",
-  paperId: "309",
+  conference: "ICMOTARSS-2026",
+  paperId: "IFERP 3RD INTL",
   title:
-    "Zero-Trust Physical Handovers: A Low-Latency Android DPC Framework for Mitigating Unintended Data Exposure",
-  date: "24 – 25 September 2026",
-  institution: "Erode Sengunthar Engineering College",
-  track: "Networks",
-  location: "Sri Sairam Engineering College, Chennai",
-  desc: "Presented research exploring an unrooted Android DPC framework using application isolation, USB restrictions, and TEE-backed cryptographic key management.",
+    "AI-Enabled Spider Drone System for Real-Time Weed Eradication in Wheat Fields",
+  date: "Presented 2026",
+  institution: "LJ University, Ahmedabad",
+  track: "Computer Vision & Precision Agriculture",
+  location: "IFERP 3rd International Conference 2026",
+  desc: "Designed an AI-powered Cable-Driven Parallel Robot (CDPR) Spider Drone deploying Multiscale CNN + YOLOv7 tracking to achieve 98.92% real-time weed recognition accuracy, paired with a fuzzy PID controller for high-voltage non-chemical eradication with zero residues.",
 };
 
 type OngoingSystem = {
@@ -3383,21 +2989,22 @@ type OngoingSystem = {
 const ONGOING: OngoingSystem[] = [
   {
     id: "01",
-    name: "S.H.I.E.L.D",
-    fullName: "Secure Handover Integrity, Evidence, Logging and Delegation.",
-    status: "ACTIVE DEVELOPMENT",
-    desc: "Unrooted Android DPC security framework with application isolation, USB restrictions, TEE cryptographic key management, and emergency lockdown.",
-    image: "/projects/shield.jpg",
-    imageAlt: "S.H.I.E.L.D Android Device Policy Controller security framework interface",
-    href: "#work",
+    name: "StackMind (Manthan AI)",
+    fullName: "Multi-Model AI Coding Assistant & VS Code Extension.",
+    status: "PRODUCTION BUILD",
+    desc: "Integrates 4 LLMs (Claude, GPT-4, Groq LLaMA, Gemini) with an intelligent complexity-based model router and a vectorized RAG pipeline parsing entire workspace codebases.",
+    image: "/projects/stackmind.jpg",
+    imageAlt: "StackMind multi-model AI coding assistant architecture",
+    href: "https://github.com/zalamanthan101/manthan_ai",
   },
   {
     id: "02",
-    name: "LandGuard AI",
-    status: "ACTIVE DEVELOPMENT",
-    desc: "AI-powered landslide risk monitoring and early-warning platform using satellite imagery, rainfall data, terrain and soil data with an interactive React-Leaflet GIS dashboard.",
-    image: "/projects/landguard.jpg",
-    imageAlt: "LandGuard AI geospatial landslide monitoring and early warning dashboard",
+    name: "Sentinel AI",
+    fullName: "4-Agent Concurrent Resume Analyzer · DA-IICT Top 10 Finalist.",
+    status: "MULTI-AGENT AI",
+    desc: "Engineered a 4-agent concurrent pipeline (Parser, Matcher, Normalizer, Inquisitor) conducting contextual matrix comparisons of resumes against job descriptions.",
+    image: "/projects/sentinel.jpg",
+    imageAlt: "Sentinel AI multi-agent resume analysis pipeline",
     href: "#work",
   },
 ];
@@ -3457,7 +3064,7 @@ function Research() {
                 <BookOpen size={18} />
               </span>
               <span className="font-mono text-2xl font-bold tracking-tight text-accent sm:text-3xl">
-                07
+                06
               </span>
               <div>
                 <h2 className="font-display text-lg font-bold uppercase tracking-[0.12em] text-[#F5F7F5] sm:text-xl">
@@ -3586,14 +3193,14 @@ function Research() {
                       <span className="h-1 w-1 rounded-full bg-accent animate-pulse motion-reduce:animate-none" />
                     </div>
 
-                    {/* Clean minimal DPC // TEE status readout inside phone */}
+                    {/* Clean minimal AI Vision status readout inside graphic frame */}
                     <div className="relative z-10 flex flex-col items-center gap-2 px-2 text-center">
                       <span className="inline-flex items-center gap-1 rounded-full border border-accent/45 bg-accent/10 px-2 py-0.5 font-mono text-[7.5px] uppercase tracking-[0.18em] text-accent">
                         <span className="h-1 w-1 rounded-full bg-accent animate-pulse motion-reduce:animate-none" />
-                        ZERO-TRUST
+                        98.92% ACC
                       </span>
-                      <span className="font-mono text-[8.5px] font-semibold uppercase tracking-[0.22em] text-accent/90">
-                        DPC // TEE
+                      <span className="font-mono text-[8.5px] font-semibold uppercase tracking-[0.2em] text-accent/90">
+                        YOLOv7 // CNN
                       </span>
                       <div className="flex items-center gap-1" aria-hidden>
                         <span className="h-0.5 w-3 rounded-full bg-accent/65" />
@@ -3630,7 +3237,7 @@ function Research() {
                     <span className="inline-flex items-center gap-2 rounded-full border border-accent/50 bg-accent/10 px-3.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-accent">
                       <GraduationCap size={14} />
                       <span>
-                        {RESEARCH_PAPER.conference} • PAPER ID: {RESEARCH_PAPER.paperId}
+                        {RESEARCH_PAPER.conference} • {RESEARCH_PAPER.paperId}
                       </span>
                     </span>
 
@@ -3708,10 +3315,10 @@ function Research() {
                 </span>
                 <div>
                   <h3 className="font-display text-lg font-bold uppercase tracking-[0.12em] text-[#F5F7F5] sm:text-xl">
-                    Ongoing Research Systems
+                    Featured AI Architectures
                   </h3>
                   <div className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#929A96]">
-                    Active Research · Prototypes · Development
+                    Multi-Model · RAG · Concurrent Agents
                   </div>
                 </div>
               </div>
@@ -3800,41 +3407,35 @@ function Research() {
 
 const TIMELINE = [
   {
-    year: "2019 — 2022",
+    year: "2023 — 2024",
     items: [
-      "Daniel Thomas Matric Higher Secondary School — HSC: 76.1% · SSLC: 63.6%",
+      "Completed Higher Secondary (12th Commerce) — Gujarat Board with focus on Computer Science",
     ],
   },
   {
-    year: "2022",
+    year: "2024",
     items: [
-      "Started Integrated M.Tech in CSE at Erode Sengunthar Engineering College (CGPA: 8.09 up to 8th Semester)",
+      "Started MSc. IT (Integrated) at LJ University, Ahmedabad (2024 – 2027)",
     ],
   },
   {
     year: "2025",
     items: [
-      "SOC-X — Security Operation Center Extreme (Jul 2025 — Aug 2025)",
-      "Modus Mapping — Intelligent Crime Pattern Analysis Platform (Sep 2025)",
-      "HACKZILLA 2k25 Hackathon (KPRIET) — Best Innovative Idea Award (Modus Mapping)",
-      "BitNBuild’25 Hackathon (State Rounds, GDSC CRCE) — Finalist (Modus Mapping)",
+      "Sentinel AI — 4-Agent Concurrent Resume Analyzer · Top 10 Finalist at National DA-IICT Hackathon (Unstop)",
+      "AI Resume Generator — Full-Stack Flask & WeasyPrint platform with 9 templates, smart import & Google OAuth",
     ],
   },
   {
     year: "2026",
     items: [
-      "SOC Intern — TriosCyber (Virtual, Sep 2026 — Oct 2026) · Wazuh, Splunk & MITRE ATT&CK",
-      "ICCCIoT 2026 (Sri Sairam Engineering College) — Paper ID 309: Zero-Trust Physical Handovers (Android DPC)",
-      "S.H.I.E.L.D — Secure Handover Integrity, Evidence, Logging and Delegation (Jun 2026 — Present)",
-      "LandGuard AI — AI-Powered Landslide Risk Monitoring & Early-Warning (Sep 2026 — Present)",
-      "F.A.S.A — File Automation and Security Assistance (Feb 2026 — Apr 2026)",
-      "VYASA 2K26 Inter College Event (ESEC) — 2nd Prize Winner",
+      "ICMOTARSS-2026 (IFERP 3rd International Conference) — Accepted & Presented AI-Enabled Spider Drone Paper (98.92% accuracy)",
+      "StackMind (Manthan AI) — Multi-Model AI Coding Assistant integrating 4 LLMs, vectorized RAG & VS Code extension",
     ],
   },
   {
     year: "2027",
     items: [
-      "Graduating Integrated M.Tech in Computer Science and Engineering",
+      "Graduating MSc. IT (Integrated) — LJ University, Ahmedabad",
     ],
   },
 ];
@@ -3860,7 +3461,7 @@ function Journey() {
   return (
     <Scroll3DSection id="journey">
       <div ref={ref}>
-        <SectionLabel number="08" title="The Journey" />
+        <SectionLabel number="07" title="The Journey" />
 
         <div className="relative mx-auto max-w-4xl pl-12 md:pl-24">
           <div className="absolute left-4 top-0 bottom-0 w-px bg-border md:left-10" />
@@ -3944,11 +3545,11 @@ function Journey() {
 /* -------------------- STATS -------------------- */
 
 const STATS = [
-  { n: 5, suffix: "", label: "Projects" },
-  { n: 1, suffix: "", label: "Conference Paper" },
-  { n: 3, suffix: "", label: "Awards & Honors" },
-  { n: 8.09, suffix: "", label: "CGPA · M.Tech CSE (8th Sem)" },
-  { n: 2027, suffix: "", label: "Graduation Year" },
+  { n: 8, suffix: "+", label: "AI & Full-Stack Projects" },
+  { n: 98.92, suffix: "%", label: "YOLOv7 Weed Accuracy" },
+  { n: 4, suffix: "", label: "LLM APIs Integrated" },
+  { n: 1, suffix: "", label: "Intl. Conference Paper" },
+  { n: 2027, suffix: "", label: "MSc. IT Graduation" },
 ];
 
 function Counter({ to, suffix }: { to: number; suffix: string }) {
@@ -4554,6 +4155,29 @@ function CyberGlobeVisual() {
 }
 
 function Contact() {
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    setStatus("sending");
+    try {
+      const res = await fetch("https://formspree.io/f/xgoboljr", {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      if (res.ok) {
+        setStatus("sent");
+        form.reset();
+      } else {
+        setStatus("error");
+      }
+    } catch {
+      setStatus("error");
+    }
+  };
+
   return (
     <Scroll3DSection
       id="contact"
@@ -4562,7 +4186,7 @@ function Contact() {
       backdrop={<CyberBackdrop />}
     >
       <div className="relative">
-        <SectionLabel number="09" title="Let's Connect" />
+        <SectionLabel number="08" title="Let's Connect" />
 
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
@@ -4570,53 +4194,158 @@ function Contact() {
               LET&apos;S BUILD <br />
               THE NEXT <br />
               GENERATION <br />
-              OF <span className="text-accent italic font-light">security.</span>
+              OF <span className="text-accent italic font-light">intelligence.</span>
             </h2>
           </div>
 
           <CyberGlobeVisual />
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-10 md:grid-cols-[1fr_auto] md:items-end">
-          <p className="max-w-md text-base text-muted-foreground">
-            Open to research collaborations, security engineering roles, and
-            audacious ideas. Reach me at{" "}
-            <a
-              href={CONTACT.gmail}
-              target="_blank"
-              rel="noreferrer"
-              className="text-accent underline-offset-4 hover:underline"
-            >
-              {CONTACT.email}
-            </a>
-            .
-          </p>
-          <div className="flex flex-wrap gap-3">
-            {[
-              { label: "Email", icon: Mail, href: CONTACT.gmail, external: true },
-              { label: "WhatsApp", icon: Phone, href: CONTACT.whatsapp, external: true },
-              { label: "GitHub", icon: Github, href: CONTACT.github, external: true },
-              { label: "LinkedIn", icon: Linkedin, href: CONTACT.linkedin, external: true },
-              { label: "Resume", icon: Download, href: CONTACT.resume, external: false },
-            ].map((b) => (
+        <div className="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1.05fr] lg:items-start">
+          <div className="space-y-6">
+            <p className="max-w-md text-base text-muted-foreground">
+              Open to AI engineering roles, LLM &amp; multi-agent collaborations, and
+              ambitious builds. Reach me directly or at{" "}
               <a
-                key={b.label}
-                href={b.href}
-                {...(b.external
-                  ? { target: "_blank", rel: "noreferrer" }
-                  : { download: true })}
-                className="cyber-btn group inline-flex items-center gap-2 rounded-full border border-border px-5 py-3 font-mono text-[11px] uppercase tracking-[0.2em] hover:border-accent hover:text-accent"
+                href={CONTACT.gmail}
+                target="_blank"
+                rel="noreferrer"
+                className="text-accent underline-offset-4 hover:underline"
               >
-                <b.icon size={14} />
-                {b.label}
+                {CONTACT.email}
               </a>
-            ))}
+              .
+            </p>
+            <div className="flex flex-wrap gap-3">
+              {[
+                { label: "Email", icon: Mail, href: CONTACT.gmail, external: true },
+                { label: "WhatsApp", icon: Phone, href: CONTACT.whatsapp, external: true },
+                { label: "GitHub", icon: Github, href: CONTACT.github, external: true },
+                { label: "LinkedIn", icon: Linkedin, href: CONTACT.linkedin, external: true },
+                { label: "Resume", icon: Download, href: CONTACT.resume, external: false },
+              ].map((b) => (
+                <a
+                  key={b.label}
+                  href={b.href}
+                  {...(b.external
+                    ? { target: "_blank", rel: "noreferrer" }
+                    : { download: true })}
+                  className="cyber-btn group inline-flex items-center gap-2 rounded-full border border-border px-5 py-3 font-mono text-[11px] uppercase tracking-[0.2em] hover:border-accent hover:text-accent"
+                >
+                  <b.icon size={14} />
+                  {b.label}
+                </a>
+              ))}
+            </div>
           </div>
+
+          <form
+            onSubmit={handleSubmit}
+            className="rounded-2xl border border-accent/25 bg-[#070d09]/90 p-5 sm:p-6 backdrop-blur-md space-y-4"
+          >
+            <div className="flex items-center justify-between border-b border-border/60 pb-3">
+              <span className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+                &gt; Send Direct Message
+              </span>
+              <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                Replies within 24h
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+              <div className="space-y-1.5">
+                <label
+                  htmlFor="contact-name"
+                  className="block font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
+                >
+                  Name
+                </label>
+                <input
+                  id="contact-name"
+                  type="text"
+                  name="name"
+                  required
+                  placeholder="Your name"
+                  className="w-full rounded-lg border border-border bg-background/80 px-3.5 py-2.5 text-sm text-foreground outline-none transition-colors focus:border-accent"
+                />
+              </div>
+              <div className="space-y-1.5">
+                <label
+                  htmlFor="contact-email"
+                  className="block font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
+                >
+                  Email
+                </label>
+                <input
+                  id="contact-email"
+                  type="email"
+                  name="email"
+                  required
+                  placeholder="your@email.com"
+                  className="w-full rounded-lg border border-border bg-background/80 px-3.5 py-2.5 text-sm text-foreground outline-none transition-colors focus:border-accent"
+                />
+              </div>
+            </div>
+
+            <div className="space-y-1.5">
+              <label
+                htmlFor="contact-subject"
+                className="block font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
+              >
+                Subject
+              </label>
+              <input
+                id="contact-subject"
+                type="text"
+                name="subject"
+                placeholder="Project idea, role, or collaboration"
+                className="w-full rounded-lg border border-border bg-background/80 px-3.5 py-2.5 text-sm text-foreground outline-none transition-colors focus:border-accent"
+              />
+            </div>
+
+            <div className="space-y-1.5">
+              <label
+                htmlFor="contact-message"
+                className="block font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
+              >
+                Message
+              </label>
+              <textarea
+                id="contact-message"
+                name="message"
+                required
+                rows={3}
+                placeholder="Write your message..."
+                className="w-full resize-none rounded-lg border border-border bg-background/80 px-3.5 py-2.5 text-sm text-foreground outline-none transition-colors focus:border-accent"
+              />
+            </div>
+
+            {status === "sent" && (
+              <div className="rounded-lg border border-accent/40 bg-accent/10 px-3.5 py-2 font-mono text-xs text-accent">
+                Message sent successfully. Thank you for reaching out!
+              </div>
+            )}
+            {status === "error" && (
+              <div className="rounded-lg border border-red-500/40 bg-red-500/10 px-3.5 py-2 font-mono text-xs text-red-400">
+                Could not send message. Please try emailing directly at {CONTACT.email}.
+              </div>
+            )}
+
+            <button
+              type="submit"
+              disabled={status === "sending"}
+              className="cyber-btn inline-flex items-center gap-2 rounded-lg px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-background transition-opacity hover:opacity-90 disabled:opacity-60 cursor-pointer"
+              style={{ background: "var(--accent)" }}
+            >
+              <Mail size={14} />
+              <span>{status === "sending" ? "Sending..." : "Send Message"}</span>
+            </button>
+          </form>
         </div>
 
         <div className="mt-24 flex flex-col items-start justify-between gap-4 border-t border-border pt-8 font-mono text-[11px] uppercase tracking-[0.25em] text-muted-foreground md:flex-row md:items-center">
-          <span>© 2026 Felix Royson A — All Rights Reserved</span>
-          <span>Built with intent · Thoothukudi, India</span>
+          <span>© 2026 Manthan Makwana — All Rights Reserved</span>
+          <span>Built with intent · Ahmedabad, India</span>
         </div>
       </div>
     </Scroll3DSection>
@@ -4685,26 +4414,26 @@ type Logo = { name: string; slug: string; darkInvert?: boolean };
 
 const BRAND_LOGO_URLS: Record<string, string> = {
   python: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
-  react: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
-  typescript: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+  javascript: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+  cplusplus: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg",
+  c: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg",
+  java: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg",
+  php: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg",
+  html5: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
+  css3: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg",
+  fastapi: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg",
+  flask: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg",
   nodedotjs: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
-  express: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg",
-  mongodb: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg",
-  supabase: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
-  sqlite: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg",
-  linux: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
-  windows11: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg",
+  mysql: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+  docker: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
+  vscode: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg",
   git: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
   github: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg",
-  tailwindcss: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
-  vite: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg",
-  androidstudio: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg",
-  burpsuite: "https://api.iconify.design/simple-icons/burpsuite.svg?color=%23ff6633",
-  wireshark: "https://api.iconify.design/simple-icons/wireshark.svg?color=%231679a7",
-  metasploit: "https://api.iconify.design/simple-icons/metasploit.svg?color=%232596be",
-  splunk: "https://api.iconify.design/simple-icons/splunk.svg?color=%2365a637",
-  wazuh: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/wazuh.svg",
-  nmap: "https://nmap.org/images/sitelogo-nmap.svg",
+  anthropic: "https://api.iconify.design/simple-icons/anthropic.svg?color=%23d4a27f",
+  openai: "https://api.iconify.design/simple-icons/openai.svg?color=%2310a37f",
+  googlegemini: "https://api.iconify.design/simple-icons/googlegemini.svg?color=%238e75b2",
+  meta: "https://api.iconify.design/simple-icons/meta.svg?color=%230467df",
+  langchain: "https://api.iconify.design/simple-icons/langchain.svg?color=%2334d399",
 };
 
 function BrandIcon({
@@ -4769,207 +4498,201 @@ type StackDomain = {
 
 const STACK_DOMAINS: StackDomain[] = [
   {
-    id: "cybersecurity-siem",
+    id: "ai-apis",
     number: "01",
-    shortTitle: "Cybersecurity Tools & SIEM",
-    title: "Cybersecurity Tools & SIEM",
+    shortTitle: "AI APIs & Models",
+    title: "AI APIs & Foundation Models",
     description:
-      "Tools and platforms for security assessment, monitoring, packet analysis and incident response.",
-    Icon: Shield,
+      "Multi-model LLM integration and intelligent endpoint routing across leading proprietary and high-speed inference providers.",
+    Icon: Sparkles,
     tools: [
-      { label: "Nmap", slug: "nmap" },
-      { label: "Burp Suite", slug: "burpsuite" },
-      { label: "Wireshark", slug: "wireshark" },
-      { label: "Metasploit", slug: "metasploit" },
-      { label: "Wazuh", slug: "wazuh" },
-      { label: "Splunk", slug: "splunk" },
+      { label: "Anthropic Claude", sub: "Reasoning & Code", slug: "anthropic" },
+      { label: "OpenAI GPT-4", sub: "General & Structured AI", slug: "openai" },
+      { label: "Groq LLaMA", sub: "Ultra-Low Latency Inference", slug: "meta" },
+      { label: "Google Gemini", sub: "Multimodal Generation", slug: "googlegemini" },
     ],
     projects: [
       {
-        name: "SOC-X",
-        subtitle: "Security Operations Dashboard",
-        href: "https://github.com/felixroyson/soc-command-center",
-        external: true,
-      },
-      {
-        name: "S.H.I.E.L.D",
-        subtitle: "Android DPC Security Framework",
+        name: "StackMind (Manthan AI)",
+        subtitle: "4-LLM Intelligent Model Router",
         href: "#work",
       },
       {
-        name: "TriosCyber SOC",
-        subtitle: "Wazuh & Splunk Telemetry Lab",
-        href: "#internship",
+        name: "Sentinel AI",
+        subtitle: "Groq-Powered Multi-Agent Pipeline",
+        href: "#work",
+      },
+      {
+        name: "AI Resume Generator",
+        subtitle: "Multi-Provider ATS Optimization",
+        href: "#work",
       },
     ],
   },
   {
-    id: "cybersecurity-monitoring",
+    id: "ai-ml",
     number: "02",
-    shortTitle: "Cybersecurity & Monitoring",
-    title: "Cybersecurity & Monitoring",
+    shortTitle: "AI / ML & Agents",
+    title: "AI / ML & Agentic Systems",
     description:
-      "Core security operations practices across vulnerability assessment, log analysis and alert triage.",
-    Icon: ShieldAlert,
+      "Core artificial intelligence disciplines spanning retrieval-augmented generation, concurrent agent pipelines, and computer vision.",
+    Icon: Brain,
     tools: [
-      { label: "Vulnerability Assessment", tag: "ASSESS" },
-      { label: "Web Application Security", tag: "APPSEC" },
-      { label: "Log Analysis", tag: "SIEM" },
-      { label: "Alert Triage", tag: "TRIAGE" },
-      { label: "Security Monitoring", tag: "WATCH" },
-      { label: "Incident Investigation", tag: "IR OPS" },
+      { label: "LLMs & Fine-Tuning", tag: "MODELS" },
+      { label: "RAG Pipelines", tag: "RETRIEVAL" },
+      { label: "AI Agents", tag: "MULTI-AGENT" },
+      { label: "Prompt Engineering", tag: "PROMPTING" },
+      { label: "NLP", tag: "TEXT AI" },
+      { label: "Computer Vision", tag: "YOLOv7 / CNN" },
     ],
     projects: [
       {
-        name: "SOC-X",
-        subtitle: "Brute-Force & Malware Triage",
-        href: "https://github.com/felixroyson/soc-command-center",
-        external: true,
-      },
-      {
-        name: "TriosCyber SOC",
-        subtitle: "SOC Intern Monitoring Workflow",
-        href: "#internship",
-      },
-      {
-        name: "F.A.S.A",
-        subtitle: "Automated File Security Scanning",
-        href: "https://github.com/felixroyson/trusty-file-protector",
-        external: true,
-      },
-    ],
-  },
-  {
-    id: "networking",
-    number: "03",
-    shortTitle: "Networking",
-    title: "Networking",
-    description:
-      "Protocol-level fundamentals for packet inspection, perimeter controls and traffic diagnostics.",
-    Icon: Network,
-    tools: [
-      { label: "TCP/IP", tag: "L3 / L4" },
-      { label: "DNS", tag: "RESOLVE" },
-      { label: "Routing", tag: "PATH" },
-      { label: "HTTP / HTTPS", tag: "TLS / WEB" },
-    ],
-    projects: [
-      {
-        name: "SOC-X",
-        subtitle: "IP Blocking & Telemetry Stream",
-        href: "https://github.com/felixroyson/soc-command-center",
-        external: true,
-      },
-      {
-        name: "S.H.I.E.L.D",
-        subtitle: "USB & Handover Isolation Policy",
+        name: "StackMind (Manthan AI)",
+        subtitle: "Vectorized Workspace RAG",
         href: "#work",
       },
       {
-        name: "F.A.S.A",
-        subtitle: "JWT-Authenticated API Transport",
-        href: "https://github.com/felixroyson/trusty-file-protector",
-        external: true,
+        name: "Sentinel AI",
+        subtitle: "4-Agent Concurrent Pipeline",
+        href: "#work",
+      },
+      {
+        name: "AI Spider Drone",
+        subtitle: "Multiscale CNN + YOLOv7 (98.92%)",
+        href: "#research",
       },
     ],
   },
   {
-    id: "os-vcs",
-    number: "04",
-    shortTitle: "OS & Version Control",
-    title: "OS & Version Control",
+    id: "languages",
+    number: "03",
+    shortTitle: "Languages",
+    title: "Programming Languages",
     description:
-      "Cross-platform system environments and Git workflows supporting reproducible security engineering.",
+      "Core programming languages powering AI backends, concurrent agent orchestration, extension tooling, and algorithms.",
+    Icon: Code2,
+    tools: [
+      { label: "Python", sub: "AI, FastAPI & Agents", slug: "python" },
+      { label: "JavaScript", sub: "VS Code Ext & Web UI", slug: "javascript" },
+      { label: "C++", sub: "Algorithms & Systems", slug: "cplusplus" },
+      { label: "C", sub: "Core Programming", slug: "c" },
+      { label: "Java", sub: "OOP & Backend", slug: "java" },
+    ],
+    projects: [
+      {
+        name: "StackMind (Manthan AI)",
+        subtitle: "Python FastAPI + VS Code Extension",
+        href: "#work",
+      },
+      {
+        name: "Sentinel AI",
+        subtitle: "Python Concurrent Multi-Agent Core",
+        href: "#work",
+      },
+      {
+        name: "AI Resume Generator",
+        subtitle: "Python Flask + Live JS Templates",
+        href: "#work",
+      },
+    ],
+  },
+  {
+    id: "frameworks",
+    number: "04",
+    shortTitle: "Frameworks & APIs",
+    title: "Frameworks & Backend Stack",
+    description:
+      "High-throughput Python and JavaScript backend frameworks for serving LLM pipelines, OAuth flows, and PDF generation.",
     Icon: Server,
     tools: [
-      { label: "Linux", slug: "linux" },
-      { label: "Windows", slug: "windows11" },
-      { label: "Git", slug: "git" },
-      { label: "GitHub", slug: "github", darkInvert: true },
+      { label: "FastAPI", sub: "Async AI Services", slug: "fastapi" },
+      { label: "Flask", sub: "Web & Agent APIs", slug: "flask", darkInvert: true },
+      { label: "Node.js", sub: "JS Runtime & Tooling", slug: "nodedotjs" },
+      { label: "HTML / CSS", sub: "Responsive Web UI", slug: "html5" },
+      { label: "PHP", sub: "Server-Side Web", slug: "php" },
+      { label: "WeasyPrint", tag: "PDF ENGINE" },
     ],
     projects: [
       {
-        name: "S.H.I.E.L.D",
-        subtitle: "Android DPC & Audit Framework",
+        name: "StackMind (Manthan AI)",
+        subtitle: "FastAPI Model Router Backend",
         href: "#work",
       },
       {
-        name: "F.A.S.A",
-        subtitle: "Cross-Folder Storage Automation",
-        href: "https://github.com/felixroyson/trusty-file-protector",
-        external: true,
+        name: "AI Resume Generator",
+        subtitle: "Flask + WeasyPrint PDF Export",
+        href: "#work",
+      },
+      {
+        name: "Sentinel AI",
+        subtitle: "Flask Multi-Agent Orchestrator",
+        href: "#work",
+      },
+    ],
+  },
+  {
+    id: "databases",
+    number: "05",
+    shortTitle: "Vector & SQL DBs",
+    title: "Vector & Relational Databases",
+    description:
+      "Vector stores for semantic codebase retrieval and relational databases for user accounts, analytics, and structured records.",
+    Icon: Database,
+    tools: [
+      { label: "ChromaDB", tag: "VECTOR DB" },
+      { label: "Pinecone", tag: "CLOUD VECTOR" },
+      { label: "MySQL", sub: "Relational SQL", slug: "mysql" },
+      { label: "PL/SQL", tag: "PROCEDURAL SQL" },
+    ],
+    projects: [
+      {
+        name: "StackMind (Manthan AI)",
+        subtitle: "Vectorized Codebase Context Layer",
+        href: "#work",
+      },
+      {
+        name: "AI Resume Generator",
+        subtitle: "User Auth, Admin & Analytics",
+        href: "#work",
       },
       {
         name: "GitHub Repositories",
-        subtitle: "All Open-Source Builds",
+        subtitle: "Open-Source AI Builds",
         href: CONTACT.github,
         external: true,
       },
     ],
   },
   {
-    id: "programming-web",
-    number: "05",
-    shortTitle: "Programming & Web Dev",
-    title: "Programming & Web Development",
-    description:
-      "Scripting and modern TypeScript full-stack development for intelligent security applications.",
-    Icon: Code2,
-    tools: [
-      { label: "Python", sub: "Basic Scripting", slug: "python" },
-      { label: "React.js", slug: "react" },
-      { label: "TypeScript", slug: "typescript" },
-      { label: "Node.js", slug: "nodedotjs" },
-      { label: "Express.js", slug: "express", darkInvert: true },
-    ],
-    projects: [
-      {
-        name: "LandGuard AI",
-        subtitle: "LightGBM, XGBoost & React GIS",
-        href: "#work",
-      },
-      {
-        name: "SOC-X",
-        subtitle: "React + TypeScript + Python SOC",
-        href: "https://github.com/felixroyson/soc-command-center",
-        external: true,
-      },
-      {
-        name: "F.A.S.A",
-        subtitle: "React, Node.js & Express Platform",
-        href: "https://github.com/felixroyson/trusty-file-protector",
-        external: true,
-      },
-    ],
-  },
-  {
-    id: "databases",
+    id: "tools-infra",
     number: "06",
-    shortTitle: "Databases",
-    title: "Databases",
+    shortTitle: "Tools & Infra",
+    title: "Tools & Infrastructure",
     description:
-      "Document, relational and embedded data stores for telemetry persistence, geospatial records and metadata.",
-    Icon: Database,
+      "Developer workflows, containerization basics, version control, and LLM observability with LangSmith.",
+    Icon: Layers,
     tools: [
-      { label: "MongoDB", sub: "NoSQL Document Store", slug: "mongodb" },
-      { label: "Supabase", sub: "Postgres & Auth", slug: "supabase" },
-      { label: "SQLite", sub: "Embedded Relational SQL", slug: "sqlite" },
+      { label: "Git", slug: "git" },
+      { label: "GitHub", slug: "github", darkInvert: true },
+      { label: "VS Code", slug: "vscode" },
+      { label: "Docker (Basics)", slug: "docker" },
+      { label: "LangSmith", sub: "LLM Tracing & Eval", slug: "langchain" },
     ],
     projects: [
       {
-        name: "F.A.S.A",
-        subtitle: "MongoDB File Scan Persistence",
-        href: "https://github.com/felixroyson/trusty-file-protector",
-        external: true,
-      },
-      {
-        name: "Modus Mapping",
-        subtitle: "Supabase Geospatial Pattern DB",
+        name: "StackMind (Manthan AI)",
+        subtitle: "Custom VS Code Extension",
         href: "#work",
       },
       {
-        name: "S.H.I.E.L.D",
-        subtitle: "Local Handover Audit Logging",
+        name: "GitHub Profile",
+        subtitle: "github.com/zalamanthan101",
+        href: CONTACT.github,
+        external: true,
+      },
+      {
+        name: "Sentinel AI",
+        subtitle: "Multi-Agent Evaluation Workflow",
         href: "#work",
       },
     ],
@@ -4977,27 +4700,27 @@ const STACK_DOMAINS: StackDomain[] = [
 ];
 
 const STACK_MARQUEE_LOGOS: Logo[] = [
-  { name: "Linux", slug: "linux" },
   { name: "Python", slug: "python" },
-  { name: "React.js", slug: "react" },
-  { name: "TypeScript", slug: "typescript" },
+  { name: "FastAPI", slug: "fastapi" },
+  { name: "Flask", slug: "flask", darkInvert: true },
+  { name: "Claude", slug: "anthropic" },
+  { name: "OpenAI GPT-4", slug: "openai" },
+  { name: "Google Gemini", slug: "googlegemini" },
+  { name: "Groq LLaMA", slug: "meta" },
+  { name: "LangSmith", slug: "langchain" },
+  { name: "JavaScript", slug: "javascript" },
   { name: "Node.js", slug: "nodedotjs" },
-  { name: "Express.js", slug: "express", darkInvert: true },
-  { name: "Wazuh", slug: "wazuh" },
-  { name: "Splunk", slug: "splunk" },
-  { name: "Wireshark", slug: "wireshark" },
-  { name: "Nmap", slug: "nmap" },
-  { name: "Burp Suite", slug: "burpsuite" },
-  { name: "Metasploit", slug: "metasploit" },
-  { name: "Android Studio", slug: "androidstudio" },
+  { name: "C++", slug: "cplusplus" },
+  { name: "C", slug: "c" },
+  { name: "Java", slug: "java" },
+  { name: "HTML5", slug: "html5" },
+  { name: "CSS3", slug: "css3" },
+  { name: "PHP", slug: "php" },
+  { name: "MySQL", slug: "mysql" },
+  { name: "Docker", slug: "docker" },
+  { name: "VS Code", slug: "vscode" },
   { name: "Git", slug: "git" },
   { name: "GitHub", slug: "github", darkInvert: true },
-  { name: "Windows", slug: "windows11" },
-  { name: "MongoDB", slug: "mongodb" },
-  { name: "Supabase", slug: "supabase" },
-  { name: "SQLite", slug: "sqlite" },
-  { name: "Tailwind CSS", slug: "tailwindcss" },
-  { name: "Vite", slug: "vite" },
 ];
 
 type ActiveLogoCtx = {
@@ -5210,7 +4933,7 @@ function TechStack() {
                 Stack &amp; <span className="italic font-light text-accent">Tools</span>
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Technologies, frameworks, security tools and platforms I use to build, test and secure systems.
+                Languages, LLM APIs, RAG pipelines, frameworks, and tools I use to build and ship AI systems.
               </p>
               <div aria-hidden className="mt-3 h-[2px] w-14 rounded-full bg-accent/80" />
             </div>
@@ -5708,7 +5431,6 @@ function HomePage() {
       <About />
       <Education />
       <TechStack />
-      <InternshipExperience />
       <Work />
       <Achievements />
       <Research />
